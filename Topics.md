@@ -1,4 +1,4 @@
-Git/GitHub
+# Git/GitHub
 
 Pull/push
 
@@ -18,7 +18,7 @@ Use GitHub wiki
 
 Use GitHub actions
 
-Jenkins
+# Jenkins
 How to create a job
 
 How to build a job
